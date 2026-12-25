@@ -17,10 +17,12 @@ MSc Computer Science student at the University of Eastern Finland, Joensuu. I bu
 
 ## Featured projects
 
-- [SQL-Reporting-Portfolio](https://github.com/yavar0011/SQL-Reporting-Portfolio) — Banking and financial reporting SQL scripts for credit risk, regulatory reporting, and audit trails
-- [python-automation-scripts](https://github.com/yavar0011/python-automation-scripts) — 10 standalone Python automation scripts for file processing, ETL, API monitoring, and report generation
-- [data-visualization-dashboards](https://github.com/yavar0011/data-visualization-dashboards) — Interactive Plotly/Dash dashboards for banking KPIs and credit portfolio analysis
-- [big-data-processing](https://github.com/yavar0011/big-data-processing) — Big data processing with Python and SQL
+- [big-data-transaction-pipeline](https://github.com/yavar0011/big-data-transaction-pipeline) — PySpark pipeline processing 5M+ banking transactions with data quality checks, aggregation, and reporting
+- [excel-report-automation](https://github.com/yavar0011/excel-report-automation) — Python tool that turns raw Excel/CSV data into formatted, charted reports
+- [handwritten-digit-recognition](https://github.com/yavar0011/handwritten-digit-recognition) — Handwritten digit recognition with a convolutional neural network (CNN)
+- [sql-reporting-toolkit](https://github.com/yavar0011/sql-reporting-toolkit)
+- [data-quality-checker](https://github.com/yavar0011/data-quality-checker)
+- [time-series-forecasting](https://github.com/yavar0011/time-series-forecasting)
 
 ## Connect with me
 
