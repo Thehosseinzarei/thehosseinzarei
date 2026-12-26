@@ -17,18 +17,18 @@ MSc Computer Science student at the University of Eastern Finland, Joensuu. I bu
 
 ## Featured projects
 
-- [big-data-transaction-pipeline](https://github.com/yavar0011/big-data-transaction-pipeline) — PySpark pipeline processing 5M+ banking transactions with data quality checks, aggregation, and reporting
-- [excel-report-automation](https://github.com/yavar0011/excel-report-automation) — Python tool that turns raw Excel/CSV data into formatted, charted reports
-- [handwritten-digit-recognition](https://github.com/yavar0011/handwritten-digit-recognition) — Handwritten digit recognition with a convolutional neural network (CNN)
-- [sql-reporting-toolkit](https://github.com/yavar0011/sql-reporting-toolkit)
-- [data-quality-checker](https://github.com/yavar0011/data-quality-checker)
-- [time-series-forecasting](https://github.com/yavar0011/time-series-forecasting)
+- [big-data-transaction-pipeline](https://github.com/thehosseinzarei/big-data-transaction-pipeline) — PySpark pipeline processing 5M+ banking transactions with data quality checks, aggregation, and reporting
+- [excel-report-automation](https://github.com/thehosseinzarei/excel-report-automation) — Python tool that turns raw Excel/CSV data into formatted, charted reports
+- [handwritten-digit-recognition](https://github.com/thehosseinzarei/handwritten-digit-recognition) — Handwritten digit recognition with a convolutional neural network (CNN)
+- [sql-reporting-toolkit](https://github.com/thehosseinzarei/sql-reporting-toolkit)
+- [data-quality-checker](https://github.com/thehosseinzarei/data-quality-checker)
+- [time-series-forecasting](https://github.com/thehosseinzarei/time-series-forecasting)
 
 ## Connect with me
 
-- 🌐 **Website / Portfolio:** https://yavar0011.github.io/
+- 🌐 **Website / Portfolio:** https://thehosseinzarei.github.io/
 - 💼 **LinkedIn:** https://www.linkedin.com/in/hosseinzareikaryani/
-- 🧑‍💻 **GitHub:** https://github.com/yavar0011
+- 🧑‍💻 **GitHub:** https://github.com/thehosseinzarei
 - 🛠️ **Upwork:** https://www.upwork.com/freelancers/hosseinz4
 
 Open to freelance projects and collaboration in data, automation, and reporting.
