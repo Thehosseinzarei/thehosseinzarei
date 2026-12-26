@@ -17,8 +17,7 @@ MSc Computer Science student at the University of Eastern Finland, Joensuu. I bu
 
 ## Featured projects
 
-- [big-data-transaction-pipeline](https://github.com/thehosseinzarei/big-data-transaction-pipeline) — PySpark pipeline processing 5M+ banking transactions with data quality checks, aggregation, and reporting
-- [excel-report-automation](https://github.com/thehosseinzarei/excel-report-automation) — Python tool that turns raw Excel/CSV data into formatted, charted reports
+- [big-data-transaction-pipeline](https://github.com/thehosseinzarei/big-data-transaction-pipeline) — PySpark pipeline processing 5M+ banking transactions with data quality checks, aggregation, and reporting- [excel-report-automation](https://github.com/thehosseinzarei/excel-report-automation) — Python tool that turns raw Excel/CSV data into formatted, charted reports
 - [handwritten-digit-recognition](https://github.com/thehosseinzarei/handwritten-digit-recognition) — Handwritten digit recognition with a convolutional neural network (CNN)
 - [sql-reporting-toolkit](https://github.com/thehosseinzarei/sql-reporting-toolkit)
 - [data-quality-checker](https://github.com/thehosseinzarei/data-quality-checker)
@@ -27,7 +26,7 @@ MSc Computer Science student at the University of Eastern Finland, Joensuu. I bu
 ## Connect with me
 
 - 🌐 **Website / Portfolio:** https://thehosseinzarei.github.io/
-- 💼 **LinkedIn:** https://www.linkedin.com/in/hosseinzareikaryani/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/thehosseinzarei/
 - 🧑‍💻 **GitHub:** https://github.com/thehosseinzarei
 - 🛠️ **Upwork:** https://www.upwork.com/freelancers/hosseinz4
 
